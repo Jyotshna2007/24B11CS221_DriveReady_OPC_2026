@@ -2,7 +2,7 @@
 
 ## Project: Sweet Crumbs Home Bakery Customer Support Chatbot
 
-This project builds a simple AI-powered customer support chatbot for
+This project builds a simple AI-powered customer support chatbot for 
 **Sweet Crumbs Home Bakery** using LangChain and the Groq API. The
 chatbot answers customer questions about bakery products, prices,
 eggless options, order notice requirements, and delivery-related
