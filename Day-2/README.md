@@ -1,7 +1,7 @@
 # Day 2 — Prompts, memory and the Python agents need
 
 **Program:** Drive Ready – AI Agents | One Person Company (OPC) Initiative
-**Student:** Kondepudi Jyotshna (24B11CS221)
+**Student:** Kondepudi Jyotshna (24B11CS221) 
 **Case study:** Sweet Crumbs Home Bakery
 
 Day 1 gave us one API call. Day 2 turns it into a real chatbot: it
